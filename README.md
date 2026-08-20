@@ -1,23 +1,61 @@
-# Hey, I'm Taher
+<div align="center">
 
-Android developer based in Gaza, working mainly with Kotlin and Jetpack Compose. Three years in, most of that time spent on Clean Architecture (MVVM/MVI), Coroutines/Flow, and turning Figma designs into UI that actually holds up in production. I also do voice-over work on the side, so if you ever need both an app built and narrated, I'm your guy.
+# TAHER QUDAIH
 
-I've mentored junior Android developers at the Islamic University of Gaza, and I take on freelance projects when the timing works out.
+*Android Engineer — Kotlin & Jetpack Compose*
 
-## Projects
+</div>
 
-**[Beatly](https://github.com/taherzeiad/Beatly)** — A music streaming app I built out from a full Figma design system. Home, search, library, player, artist details — all wired up with MVVM and Hilt, plus a navigation graph I had to rebuild more than once to get right.
+<br>
 
-**[Aber Driver](https://github.com/taherzeiad/UperDlievery)** — The driver-side app for a ride-hailing platform. Built a shared Compose UI kit first, then the full trip flow on top of it: requests, pickup navigation, in-app chat with riders.
+Three years of building Android apps that actually ship — not just prototypes that look good in a demo. I work mostly in Kotlin and Jetpack Compose, structure things around Clean Architecture, and spend more time than I'd like debugging state management until it finally behaves. Outside of code, I do voice-over work, which might explain why I care as much about how things *read* as how they run.
 
-**[Fruit-Hub](https://github.com/taherzeiad/Fruit-Hub)** — An e-commerce app for ordering and delivering fresh fruit. Focused on keeping the UI simple and the checkout flow fast.
+I've mentored junior developers at the Islamic University of Gaza, and taken on freelance builds where the brief was basically "make it feel premium."
 
-**[Notes-Taking](https://github.com/taherzeiad/Notes-Taking)** — A lightweight notes app for saving ideas, quotes, and reminders without the clutter most note apps end up with.
+<br>
 
-**[SaffiEDUApp](https://github.com/taherzeiad/SaffiEDUApp)** — Contributed to this one, an educational app connecting students, teachers, and institutions.
+---
 
-## Reach me
+<br>
 
-- LinkedIn: [linkedin.com/in/taherqudeih](https://www.linkedin.com/in/taherqudeih)
-- Email: taherqudeih@gmail.com
-- WhatsApp: [wa.me/970567814317](https://wa.me/970567814317)
+<div align="center">
+
+### SELECTED WORK
+
+</div>
+
+<br>
+
+**Beatly**
+A music streaming app grown out of a full Figma design system — home, search, library, and player screens, each one rebuilt more than once until the navigation actually felt effortless.
+→ [github.com/taherzeiad/Beatly](https://github.com/taherzeiad/Beatly)
+
+**Aber Driver**
+The driver side of a ride-hailing platform. Started with a shared component kit, then layered the entire trip lifecycle on top — requests, live navigation to pickup, in-app messaging with riders.
+→ [github.com/taherzeiad/UperDlievery](https://github.com/taherzeiad/UperDlievery)
+
+**Fruit-Hub**
+An e-commerce build for fresh produce delivery, stripped down to a fast checkout and a UI that doesn't get in the way of buying fruit.
+→ [github.com/taherzeiad/Fruit-Hub](https://github.com/taherzeiad/Fruit-Hub)
+
+**Notes-Taking**
+A quiet, no-frills notes app — for the ideas and quotes that don't need a folder structure, just a place to land.
+→ [github.com/taherzeiad/Notes-Taking](https://github.com/taherzeiad/Notes-Taking)
+
+**SaffiEDUApp**
+A collaborative contribution — an education platform connecting students, teachers, and institutions in one place.
+→ [github.com/taherzeiad/SaffiEDUApp](https://github.com/taherzeiad/SaffiEDUApp)
+
+<br>
+
+---
+
+<br>
+
+<div align="center">
+
+### LET'S TALK
+
+[LinkedIn](https://www.linkedin.com/in/taherqudeih) · [Email](mailto:taherqudeih@gmail.com) · [WhatsApp](https://wa.me/970567814317)
+
+</div>
